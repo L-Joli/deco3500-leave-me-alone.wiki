@@ -1,4 +1,4 @@
-# Ethical Considerations
+# Ethical Considerations - Feelio
 **Framework used:** 
 1. [Ethical Disclaimer](https://www.ethicsfordesigners.com/ethical-disclaimer?rq=Ethical%20Disclaimer)
 2. [Normative Design Scheme](https://www.ethicsfordesigners.com/normative-design-scheme?rq=Normative%20Design%20Scheme) (Supplementary)
