@@ -1,3 +1,4 @@
+# Ethical Considerations
 **Framework used:** 
 1. [Ethical Disclaimer](https://www.ethicsfordesigners.com/ethical-disclaimer?rq=Ethical%20Disclaimer)
 2. [Normative Design Scheme](https://www.ethicsfordesigners.com/normative-design-scheme?rq=Normative%20Design%20Scheme) (Supplementary)
@@ -8,7 +9,7 @@
 - Early draft: framed around private reflection on boundary-related discomfort (Round 1 interviews).
 - Rewritten for Feelio, a pair of connected emotion charms for couples, after the concept moved to shared emotion signalling and after Round 3 usability testing.
 - Updated after Round 4 (refined prototype evaluation and survey)
-- Updated after Week 12 tradeshow (came from their written feedback are marked "Tradeshow" in Section 4.) 
+- Updated after the Week 12 tradeshow (points that came from visitors' written feedback are marked "Tradeshow" in Section 4).
 ---
 
 # Framework - Ethical Disclaimer
@@ -80,23 +81,42 @@ Brainstormed from team discussions, interviews, usability testing and tradeshow 
 ---
 
 ## 5. We Take Responsibility For... / We Do Not Take Responsibility For...
-*Team decision: which unethical situations fall within the project's ethical scope? Each row matches the theme with the same letter in Section 4, and the numbers in brackets refer to the situations in Section 4.*
+*Team decision: which unethical situations fall within the project's ethical scope? Each block matches the theme with the same letter in Section 4, and the numbers in brackets refer to the situations in Section 4.*
 
-| Theme | We take responsibility for | We do not take responsibility for |
-|---|---|---|
-| **A. Pressure and control** | **Not creating pressure to share or respond (#1, #3, #4)**<br>Sharing is optional, and "Just sharing" is always available as a need. Replies are supportive presets (e.g. "No rush", "Thinking of you"). The light is subtle rather than a notification; a reviewer noted it can still create an expectation of an immediate reply, so mute and pause controls are recorded as future work. The mood history feature was removed after the concern that it could be weaponised, so past states cannot be replayed as evidence. The prototype keeps only each partner's latest update.<br><br>**Not reinforcing a power imbalance (#2, #15)**<br>We keep the handling of negative emotion deliberately abstract and avoid features that give one partner influence over the other (Decision Log D020). | **The agreements couples make with each other (#1)**<br>Couples decide their own rules for how and when they use it. One tester suggested partners agree on boundaries when they start. |
-| **B. Misreading and limited expression** | **Reducing confusion about unanswered updates (#8)**<br>Matching statuses confirm when an update has been acknowledged, so a sender is less likely to be left unsure whether their partner noticed.<br><br>**Not encouraging a single mood or judgement (#5, #6, #9)**<br>The emotion set (nine emotions) is drawn from the feelings participants described in our interviews and includes both positive and difficult feelings. Reply options are supportive, which makes judgemental replies less likely. A "prompted care" feature was dropped because it risked feeling non-genuine (D014).<br><br>**Reducing misuse of messages (#3, #6)**<br>Voice messages were replaced with preset messages (D021), lowering the risk of rude or hurtful messages being recorded and reused. One reviewer suggested letting users type their own text; we chose presets deliberately to lower the risk of misuse and data exposure, while recognising that this limits expression. | **Whether a person shares truthfully (#6)**<br>Feelio shows what a partner chooses to show.<br><br>**Cultural variation (#7)**<br>Our testing involved a small group, so we do not claim the faces and labels work across all cultures. |
-| **C. Privacy and exposure** | **Privacy by design (#10, #11)**<br>A physical privacy cover hides the partner's emotion from people nearby. Some reviewers assumed the device stores personal messages. In our prototype, Feelio uses only preset emotions and messages: no free text, voice recordings, history, accounts or personal identifiers. Emotion data is held only in the server's memory during a session and is cleared when the server restarts or the demo is reset. | **Production-level security and long-term use (#11, #12)**<br>This is a course prototype with no login, encryption or access control. Securing real data, and handling breakups or unlinking, are future work and would be required before any real-world use. |
-| **D. Avoidance, substitution and over-reliance** | **Positioning Feelio as an aid, not a replacement (#13, #14)**<br>Our pitch and poster present it as support for conversation, not a substitute for it. Feelio gives information, while understanding and responding stay with the partner. | — |
-| **E. Power dynamics and support** | **Not reinforcing unequal power dynamics (#15)**<br>See "Not reinforcing a power imbalance" in row A (D020). Feelio is intended only for two partners who both choose to use it. | **Resolving unequal power dynamics (#15)**<br>Feelio is not a safety, support or intervention tool. We take responsibility for not reinforcing such dynamics, not for resolving them, because a design cannot change a partner's intentions (D020). We state this honestly as a design constraint.<br><br>**Providing mental health support (#16)**<br>Feelio is not a mental health or support service, and the prototype does not point users to professional help. A tradeshow reviewer identified this gap, and we record it below as future work. |
+### A. Pressure and control
 
-**Future work suggested by reviewers (not in the current prototype)**
+| Responsibility | Our position |
+|---|---|
+| **We take responsibility for** | • **Not creating pressure to share or respond (#1, #3, #4)**<br>Sharing is optional, and "Just sharing" is always available as a need. Replies are supportive presets (e.g. "No rush", "Thinking of you"). The light is subtle rather than a notification; a reviewer noted it can still create an expectation of an immediate reply, so mute and pause controls are recorded as future work. The mood history feature was removed after the concern that it could be weaponised, so past states cannot be replayed as evidence. The prototype keeps only each partner's latest update.<br><br>• **Not reinforcing a power imbalance (#2, #15)**<br>We keep the handling of negative emotion deliberately abstract and avoid features that give one partner influence over the other (Decision Log D020). |
+| **We do not take responsibility for** | • **The agreements couples make with each other (#1)**<br>Couples decide their own rules for how and when they use it. One tester suggested partners agree on boundaries when they start. |
 
-- Options for users to pause sharing, or to pause or mute incoming signals, so the charm supports healthy communication rather than making people feel watched or obliged to respond. (Tradeshow, two reviewers.)
-- A clear way for a couple to unlink or exit when a relationship changes or ends. (Tradeshow.)
-- A pointer to wider professional mental health support. (Tradeshow.)
-- Longer-term evaluation with real couples, including during disagreements.
+### B. Misreading and limited expression
 
+| Responsibility | Our position |
+|---|---|
+| **We take responsibility for** | • **Reducing confusion about unanswered updates (#8)**<br>Matching statuses confirm when an update has been acknowledged, so a sender is less likely to be left unsure whether their partner noticed.<br><br>• **Not encouraging a single mood or judgement (#5, #6, #9)**<br>The emotion set (nine emotions) is drawn from the feelings participants described in our interviews and includes both positive and difficult feelings. Reply options are supportive, which makes judgemental replies less likely. A "prompted care" feature was dropped because it risked feeling non-genuine (D014).<br><br>• **Reducing misuse of messages (#3, #6)**<br>Voice messages were replaced with preset messages (D021), lowering the risk of rude or hurtful messages being recorded and reused. One reviewer suggested letting users type their own text; we chose presets deliberately to lower the risk of misuse and data exposure, while recognising that this limits expression. |
+| **We do not take responsibility for** | • **Whether a person shares truthfully (#6)**<br>Feelio shows what a partner chooses to show.<br><br>• **Cultural variation (#7)**<br>Our testing involved a small group, so we do not claim the faces and labels work across all cultures. |
+
+### C. Privacy and exposure
+
+| Responsibility | Our position |
+|---|---|
+| **We take responsibility for** | • **Privacy by design (#10, #11)**<br>A physical privacy cover hides the partner's emotion from people nearby. Some reviewers assumed the device stores personal messages. In our prototype, Feelio uses only preset emotions and messages: no free text, voice recordings, history, accounts or personal identifiers. Emotion data is held only in the server's memory during a session and is cleared when the server restarts or the demo is reset. |
+| **We do not take responsibility for** | • **Production-level security and long-term use (#11, #12)**<br>This is a course prototype with no login, encryption or access control. Securing real data, and handling breakups or unlinking, are future work and would be required before any real-world use. |
+
+### D. Avoidance, substitution and over-reliance
+
+| Responsibility | Our position |
+|---|---|
+| **We take responsibility for** | • **Positioning Feelio as an aid, not a replacement (#13, #14)**<br>Our pitch and poster present it as support for conversation, not a substitute for it. Feelio gives information, while understanding and responding stay with the partner. |
+| **We do not take responsibility for** | — |
+
+### E. Power dynamics and support
+
+| Responsibility | Our position |
+|---|---|
+| **We take responsibility for** | • **Not reinforcing unequal power dynamics (#15)**<br>See "Not reinforcing a power imbalance" in theme A (D020). Feelio is intended only for two partners who both choose to use it. |
+| **We do not take responsibility for** | • **Resolving unequal power dynamics (#15)**<br>Feelio is not a safety, support or intervention tool. We take responsibility for not reinforcing such dynamics, not for resolving them, because a design cannot change a partner's intentions (D020). We state this honestly as a design constraint.<br><br>• **Providing mental health support (#16)**<br>Feelio is not a mental health or support service, and the prototype does not point users to professional help. A tradeshow reviewer identified this gap, and we record it below as future work. |
 ---
 
 # Framework - Normative Design Scheme (Supplementary)
@@ -109,12 +129,36 @@ Brainstormed from team discussions, interviews, usability testing and tradeshow 
 | Help couples recognise and clarify each other's emotional states and needs in everyday life. | Offer a pair of connected charms on which each partner chooses an emotion and a short preset message, sends it, and answers with supportive preset replies, with a privacy cover and no voice messages or mood history. | Let each partner choose how and when to approach the other, so misinterpretation is less likely to turn into conflict. |
 
 ### 2. Assessing the design goal
+*Each theory below is answered in one block: the question, whether the design is morally right and why, and how we could change it. The table gives the verdicts at a glance.*
 
 | | Virtue Ethics | Deontology | Consequentialism |
 |---|---|---|---|
-| **The question** | Is the design morally right, judged by what a virtuous person would do? | Does it abide by moral rules and serve people's duties? | Does it produce the best outcomes for the stakeholders involved? |
-| **Is it morally right? Why (not)?** | **Mostly yes, with two risks.**<br><br>• **Honesty and moderation**<br>Sharing a feeling in a small, optional, low-effort way supports honesty without demanding long disclosure, and preset replies steer towards gentle responses rather than blame.<br><br>• **Justice**<br>Both partners have the same controls and the same options.<br><br>• **Risks to honesty and courage**<br>Limited options may push people to show a socially acceptable feeling instead of a genuine one (Section 4, #6 and #9), and the charm could let people avoid the courage needed for a direct conversation (#13 and #14). Tradeshow reviewers raised the same concern about over-reliance.<br><br>• **Who it appeals to**<br>People who want to communicate but find it hard to start, the group we targeted (D006). It may appeal less to people who prefer direct conversation, as one Round 3 participant said. | **Partly.**<br><br>• **Duties we meet**<br>Respect for each partner's autonomy and privacy (voluntary use by two partners, a privacy cover, no history, no accounts); no deception about what the prototype does, since we state its limits; and informed consent, confidentiality and the right to withdraw for research participants.<br><br>• **Duties at risk**<br>Autonomy is weakened if one partner pressures the other to use it (#1 and #2). Tradeshow reviewers stressed that messages between partners must be fully voluntary and that the design should not pressure anyone to respond. Preset replies deliberately steer how partners respond, like a script built into the product. This supports kindness but limits free expression, so we state it openly.<br><br>• **If everyone used it**<br>If every couple used it by mutual choice, the norms it relies on (consent, privacy between partners, honesty) would be respected. Under pressure, they would not. Testers were divided on whether they would use it. | **Uncertain, likely positive for mutual, healthy relationships, with clear limits.**<br><br>• **Likely benefits**<br>Fewer misreadings, easier timing of conversations, and a small sense of connection through the day (some Round 3 participants valued this). In Round 4, five of six participants saw potential for positive communication. Some tradeshow reviewers also saw it as a way to break the ice after an argument. Sharing a message alongside an emotion responds to a Round 3 finding that an emotion alone does not explain its cause or what the person wants.<br><br>• **Likely harms**<br>Worry or guilt from unexplained negative updates, a perceived obligation to respond, confusion when an update is ignored or sent by mistake, conflicting needs during an argument, feeling judged, over-trust in the signal, weaponisation, and exposure of private feelings (Round 3; Tradeshow). Participants in Round 4 also identified possible misunderstandings.<br><br>• **By stakeholder**<br>Partners carry most of the benefit and the harm. Bystanders are little affected, and the privacy cover helps. Research participants face low risk with consent. Users in relationships with an unequal power dynamic may be worse off, and the design cannot fix this (D020).<br><br>• **Limits of our evidence**<br>Small tests only (a paper prototype in Round 3, a refined prototype and short survey in Round 4) plus informal tradeshow feedback. Long-term effects on relationships are unknown. |
-| **How could we change it?** | • Keep sharing optional and keep "Just sharing" available.<br><br>• Present Feelio as a way to open a conversation rather than replace one.<br><br>• Avoid features that reward constant sharing.<br><br>• Weigh more expressive options (such as mixed emotions or typed text) against the risk of misuse. | • State clearly in our pitch and poster that Feelio is for two partners who both choose it.<br><br>• Make sure not sharing carries no visible penalty.<br><br>• Offer pause or mute controls.<br><br>• Keep the presets supportive. | • Test with real couples over a longer period, including during disagreements.<br><br>• Keep updates low-pressure.<br><br>• Add pause and mute controls, a way to unlink, and a pointer to professional support.<br><br>• Recheck this scheme whenever features change. |
+| **Verdict** | Mostly yes, with two risks. | Partly. | Uncertain, likely positive for mutual, healthy relationships, with clear limits. |
+| **Main reason** | Small, optional sharing supports honesty. Limited options and avoiding direct conversation are the risks. | Autonomy and privacy are respected when both partners choose it. Pressure puts them at risk. | Fewer misreadings and a sense of connection, weighed against pressure, over-trust and exposure. Our evidence is small. |
+
+### 2.1 Virtue Ethics
+
+| Template question | Our answer |
+|---|---|
+| **The question** | Is the design morally right, judged by what a virtuous person would do? |
+| **Is it morally right? Why (not)?** | **Mostly yes, with two risks.**<br><br>• **Honesty and moderation**<br>Sharing a feeling in a small, optional, low-effort way supports honesty without demanding long disclosure, and preset replies steer towards gentle responses rather than blame.<br><br>• **Justice**<br>Both partners have the same controls and the same options.<br><br>• **Risks to honesty and courage**<br>Limited options may push people to show a socially acceptable feeling instead of a genuine one (Section 4, #6 and #9), and the charm could let people avoid the courage needed for a direct conversation (#13 and #14). Tradeshow reviewers raised the same concern about over-reliance.<br><br>• **Who it appeals to**<br>People who want to communicate but find it hard to start, the group we targeted (D006). It may appeal less to people who prefer direct conversation, as one Round 3 participant said. |
+| **How could we change it?** | • Keep sharing optional and keep "Just sharing" available.<br><br>• Present Feelio as a way to open a conversation rather than replace one.<br><br>• Avoid features that reward constant sharing.<br><br>• Weigh more expressive options (such as mixed emotions or typed text) against the risk of misuse. |
+
+### 2.2 Deontology
+
+| Template question | Our answer |
+|---|---|
+| **The question** | Does it abide by moral rules and serve people's duties? |
+| **Is it morally right? Why (not)?** | **Partly.**<br><br>• **Duties we meet**<br>Respect for each partner's autonomy and privacy (voluntary use by two partners, a privacy cover, no history, no accounts); no deception about what the prototype does, since we state its limits; and informed consent, confidentiality and the right to withdraw for research participants.<br><br>• **Duties at risk**<br>Autonomy is weakened if one partner pressures the other to use it (#1 and #2). Tradeshow reviewers stressed that messages between partners must be fully voluntary and that the design should not pressure anyone to respond. Preset replies deliberately steer how partners respond, like a script built into the product. This supports kindness but limits free expression, so we state it openly.<br><br>• **If everyone used it**<br>If every couple used it by mutual choice, the norms it relies on (consent, privacy between partners, honesty) would be respected. Under pressure, they would not. Testers were divided on whether they would use it. |
+| **How could we change it?** | • State clearly in our pitch and poster that Feelio is for two partners who both choose it.<br><br>• Make sure not sharing carries no visible penalty.<br><br>• Offer pause or mute controls.<br><br>• Keep the presets supportive. |
+
+### 2.3 Consequentialism
+
+| Template question | Our answer |
+|---|---|
+| **The question** | Does it produce the best outcomes for the stakeholders involved? |
+| **Is it morally right? Why (not)?** | **Uncertain, likely positive for mutual, healthy relationships, with clear limits.**<br><br>• **Likely benefits**<br>Fewer misreadings, easier timing of conversations, and a small sense of connection through the day (some Round 3 participants valued this). In Round 4, five of six participants saw potential for positive communication. Some tradeshow reviewers also saw it as a way to break the ice after an argument. Sharing a message alongside an emotion responds to a Round 3 finding that an emotion alone does not explain its cause or what the person wants.<br><br>• **Likely harms**<br>Worry or guilt from unexplained negative updates, a perceived obligation to respond, confusion when an update is ignored or sent by mistake, conflicting needs during an argument, feeling judged, over-trust in the signal, weaponisation, and exposure of private feelings (Round 3; Tradeshow). Participants in Round 4 also identified possible misunderstandings.<br><br>• **By stakeholder**<br>Partners carry most of the benefit and the harm. Bystanders are little affected, and the privacy cover helps. Research participants face low risk with consent. Users in relationships with an unequal power dynamic may be worse off, and the design cannot fix this (D020).<br><br>• **Limits of our evidence**<br>Small tests only (a paper prototype in Round 3, a refined prototype and short survey in Round 4) plus informal tradeshow feedback. Long-term effects on relationships are unknown. |
+| **How could we change it?** | • Test with real couples over a longer period, including during disagreements.<br><br>• Keep updates low-pressure.<br><br>• Add pause and mute controls, a way to unlink, and a pointer to professional support.<br><br>• Recheck this scheme whenever features change. |
 
 ### 3. What this scheme changed
 
