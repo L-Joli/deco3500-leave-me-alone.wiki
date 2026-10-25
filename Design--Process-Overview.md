@@ -1,7 +1,9 @@
 Project Links and Resources 
 
-* Poster: [View poster](https://github.com/L-Joli/deco3500-leave-me-alone/blob/main/docs/trade%20show/Poster.pdf) 
-* Manual of Feelio: [View manual folder](https://github.com/L-Joli/deco3500-leave-me-alone/tree/main/docs/trade%20show)
+* Poster: [View poster](
+![](https://github.com/L-Joli/deco3500-leave-me-alone/blob/main/docs/trade%20show/Poster-1.png) 
+* Manual of Feelio: [View manual folder](
+![](https://github.com/L-Joli/deco3500-leave-me-alone/blob/main/docs/trade%20show/Manual-1.png)
 * Research and Design Evidence: [View evidence](https://github.com/L-Joli/deco3500-leave-me-alone/tree/main#research-and-design-evidence)  
 * Prototype Iterations: [View prototype iterations](https://github.com/L-Joli/deco3500-leave-me-alone/tree/main/docs/design/prototype-iterations) 
 * Usage Instructions: [View instructions](https://github.com/L-Joli/deco3500-leave-me-alone/tree/main#run-the-app) 
