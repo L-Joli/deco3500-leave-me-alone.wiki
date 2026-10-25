@@ -1,13 +1,13 @@
 Project Links and Resources 
 
-Poster: [View poster](https://github.com/L-Joli/deco3500-leave-me-alone/blob/main/docs/trade%20show/Poster.pdf) 
-Manual of Feelio: [View manual folder](https://github.com/L-Joli/deco3500-leave-me-alone/tree/main/docs/trade%20show) 
-Prototype Iterations: [View prototype iterations](https://github.com/L-Joli/deco3500-leave-me-alone/tree/main/docs/design/prototype-iterations) 
-Usage Instructions: [View instructions](https://github.com/L-Joli/deco3500-leave-me-alone/tree/main#run-the-app) 
-GitHub Repository: [View repository](https://github.com/L-Joli/deco3500-leave-me-alone/tree/main) 
-Research and Design Evidence: [View evidence](https://github.com/L-Joli/deco3500-leave-me-alone/tree/main#research-and-design-evidence) 
-Meeting Notes: [View meeting notes](https://github.com/L-Joli/deco3500-leave-me-alone/blob/main/docs/Meeting%20Notes.md) 
-Our Process (Miro): [View our process](https://miro.com/welcomeonboard/TUc3OVhBbmRnWE9wRzQ2bVgxeUxRQTZpSFJKZmxvVUJnYlBWam1IbHhzeG92endScFZyNFNnb242YUdpMFVKRGtIa3NqS2U3M0hxc3RmRy83YXV5MDlKVHk3YWtHendSNHcrN2sxMWNhcWI3MnpzK29HM1hPTkxMRnlCcWVieWdBS2NFMDFkcUNFSnM0d3FEN050ekl3PT0hdjE=?share_link_id=409301003277)
+* Poster: [View poster](https://github.com/L-Joli/deco3500-leave-me-alone/blob/main/docs/trade%20show/Poster.pdf) 
+* Manual of Feelio: [View manual folder](https://github.com/L-Joli/deco3500-leave-me-alone/tree/main/docs/trade%20show) 
+* Prototype Iterations: [View prototype iterations](https://github.com/L-Joli/deco3500-leave-me-alone/tree/main/docs/design/prototype-iterations) 
+* Usage Instructions: [View instructions](https://github.com/L-Joli/deco3500-leave-me-alone/tree/main#run-the-app) 
+* GitHub Repository: [View repository](https://github.com/L-Joli/deco3500-leave-me-alone/tree/main) 
+* Research and Design Evidence: [View evidence](https://github.com/L-Joli/deco3500-leave-me-alone/tree/main#research-and-design-evidence) 
+* Meeting Notes: [View meeting notes](https://github.com/L-Joli/deco3500-leave-me-alone/blob/main/docs/Meeting%20Notes.md) 
+* Our Process (Miro): [View our process](https://miro.com/welcomeonboard/TUc3OVhBbmRnWE9wRzQ2bVgxeUxRQTZpSFJKZmxvVUJnYlBWam1IbHhzeG92endScFZyNFNnb242YUdpMFVKRGtIa3NqS2U3M0hxc3RmRy83YXV5MDlKVHk3YWtHendSNHcrN2sxMWNhcWI3MnpzK29HM1hPTkxMRnlCcWVieWdBS2NFMDFkcUNFSnM0d3FEN050ekl3PT0hdjE=?share_link_id=409301003277)
 
 
 ***
