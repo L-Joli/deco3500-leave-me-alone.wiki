@@ -97,7 +97,6 @@ Small objects can express companionship, while handling them can become an act o
 
 We developed wireframes, storyboards, paper prototypes and physical prototypes to explore emotion selection, message sharing, interaction feedback and privacy. Early prototypes simulated voice messages and explored alternative physical controls to investigate different ways of communicating through a tangible object.
 
-### Our final prototype
 
 ## 2.4. Evaluation and refinement
 
