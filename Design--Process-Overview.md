@@ -74,6 +74,8 @@ We translated our research findings into five design implications:
 
 The 3C Collaboration Model (Fuks et al., 2008) helped us consider how emotional sharing could support communication and coordination between partners.
 
+Our interpretation of the research is documented in the [Secondary Research Synthesis](https://github.com/L-Joli/deco3500-leave-me-alone/blob/main/docs/research/secondary/secondary-research-synthesis.md). It connects emotional awareness, communication timing and tangible interaction to our design direction. The [Round 2 interview records and synthesis](https://github.com/L-Joli/deco3500-leave-me-alone/tree/main/docs/research/primary/interview-round-2) provide the primary evidence behind our five design implications.
+
 ## 2.2. Ideation and concept development
 
 ### Ideation & Social/Mobile Possibilities
@@ -94,25 +96,39 @@ Small objects can express companionship, while handling them can become an act o
 
 We developed wireframes, storyboards, paper prototypes and physical prototypes to explore emotion selection, message sharing, interaction feedback and privacy. Early prototypes simulated voice messages and explored alternative physical controls to investigate different ways of communicating through a tangible object.
 
+The [Prototype Iterations](https://github.com/L-Joli/deco3500-leave-me-alone/tree/main/docs/design/prototype-iterations) document this progression through images: initial wireframes, the app and interchangeable faceplate concept, the charm-only concept with simulated voice messaging, and the physical and functional prototypes using preset messages. These show how we moved interaction from the companion app onto the charms themselves.
+
 ## 2.4. Evaluation and refinement
 
-### Initial Prototype Evaluation (Interview Round 3)
+### Initial Prototype Evaluation — Round 3
 
-We conducted scenario-based prototype testing with six participants to explore emotional sharing and communication between partners. Testing revealed that emotion labels alone lacked sufficient context, while emotional awareness could influence how and when partners approached each other.
+We evaluated an early paper prototype with six participants using scenarios and simulated interactions. Participants recognised that emotional updates could help them adjust how they approached their partner. However, an emotion alone could be ambiguous: knowing a partner was tired or angry did not explain the cause or what response they wanted.
 
-### Refined Prototype Evaluation & Survey (Interview Round 4)
+Testing also revealed inconsistent expectations about the hand buttons and uncertainty about recording and sending voice messages. These findings helped us identify a need for clearer navigation, deliberate confirmation and greater control over communication.
 
-A further six participants evaluated the prototype and completed a survey. They valued playful, low-effort communication but struggled with physical controls and feedback. Five of six saw strong potential for positive communication; five of six also identified possible misunderstandings.
+| What we learned | How the design developed |
+| --- | --- |
+| Emotion labels alone did not explain the situation or desired response. | We paired emotions with short messages expressing communication needs. |
+| Participants expected the hands to navigate in both directions rather than divide selection and confirmation between them. | We changed to left/right navigation and a separate head confirmation action. |
+| Voice recording and sending introduced uncertainty. | We explored recording controls before moving to preset messages, reducing interaction complexity and limiting opportunities for misuse. |
 
-### Design Refinement
+These findings are documented in the [Round 3 Research Synthesis](https://github.com/L-Joli/deco3500-leave-me-alone/blob/main/docs/research/primary/interview-round-3/research-synthesis.md). The [Meeting Notes](https://github.com/L-Joli/deco3500-leave-me-alone/blob/main/docs/Meeting%20Notes.md) record revised navigation on 22 September and the move to preset messages on 1 October.
 
-Based on the findings, we refined Feelio to:
+### Refined Prototype Evaluation — Round 4
 
-- **Add Communication Context:** Pair emotions with preset communication needs.
-- **Improve Interaction Clarity:** Refine physical controls and message feedback.
-- **Support Emotional Privacy:** Introduce a physical privacy cover.
-- **Encourage Supportive Communication:** Replace simulated voice messages with preset replies and refine their wording.
-- **Provide Subtle Feedback:** Add light signals to communicate interaction states.
+Three couples evaluated the refined prototype, and six participants completed a survey. Participants valued the playful, low-effort interaction, but testing exposed further problems with discoverability and message interpretation.
+
+Participants missed the head confirmation action and did not independently discover the long-press interaction for viewing replies. Simultaneous updates could also make it difficult to distinguish a partner’s message from their reply. Some preset messages sounded more serious than intended, while certain replies did not fit the sender’s request.
+
+The final showcase provides visible reply controls and conversation history. Its message options also include lighter check-ins and replies suited to particular requests. These address issues identified during testing, although further evaluation would be needed to establish whether the revised interactions resolve them.
+
+The [Round 4 Thematic Analysis](https://github.com/L-Joli/deco3500-leave-me-alone/blob/main/docs/research/primary/interview-round-4/thematic-analysis.md) records these findings and proposed next steps. The [Survey Responses](https://github.com/L-Joli/deco3500-leave-me-alone/blob/main/docs/research/primary/interview-round-4/survey-response.md) provide supporting evidence: five of six respondents rated the potential for positive communication at 4 or 5. Four said misunderstandings depended on the situation, one answered yes and one answered no.
+
+### What We Learned and Remaining Limitations
+
+The evaluations shifted our attention from displaying emotions to helping partners interpret and respond to them. They also showed that playful physical interactions still require clear controls and feedback.
+
+Some issues remain, including making head confirmation more discoverable and balancing acknowledgement with possible pressure to respond. The evaluations involved simulated interactions and hypothetical situations, so they demonstrate usability concerns and perceived value rather than improvements in long-term relationship outcomes.
 
 # 3. Team Role and Contributions
 
