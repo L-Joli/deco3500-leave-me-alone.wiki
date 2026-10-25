@@ -1,0 +1,145 @@
+# 1. Project Summary
+
+## 1.1. Problem
+
+### Domain Exploration & Initial Research (Interview Round 1)
+
+We initially explored boundary-related discomfort in romantic relationships through secondary research and interviews with six participants. Findings revealed that emotional states influenced how couples experienced relationship concerns and decided when to communicate.
+
+## 1.2. Design opportunity
+
+### Domain Evolution & Design Opportunity
+
+We began by exploring relationship boundaries in romantic relationships. As we investigated this broad topic, a recurring pattern emerged around emotional awareness: partners often noticed changes in each other’s emotions but were unsure when or how to approach one another. This uncertainty could lead to misunderstandings and arguments. Drawing on Schmidt (2002), we recognised that emotional awareness does not necessarily lead to understanding.
+
+We therefore narrowed our focus to emotional clarification and communication timing, exploring how partners could better understand each other’s feelings and needs and find the right moment to communicate.
+
+## 1.3. Proposed solution
+
+### Feelio
+
+**Small signals for closer connections**
+
+Feelio is a pair of connected bag charms that lets couples share how they feel and what they need, even when they are in different locations. Each partner carries one charm and can select an emotion, pair it with a preset message such as “A little space, please,” and send it to the other.
+
+A subtle light signals an incoming update. The recipient opens a privacy cover to view it and can send a preset reply, such as “No rush.” Matching statuses, including “Ready together” or “Talk later,” confirm mutual acknowledgement.
+
+### Why Feelio is designed this way
+
+**Sharing needs, not just emotions**
+
+Knowing that a partner feels “tired” does not clarify what support they need. Pairing the emotion with a short message, such as “A little space, please,” helps the other partner decide how and when to approach them (Fuks et al., 2008).
+
+**Preset responses guide supportive replies**
+
+Feelio constrains interaction to shape a better kind of interaction (Olsson et al., 2020), building a deliberate “script” into the product (Akrich, 1992). Preset responses reduce the effort of finding the right words, making it easier to acknowledge a partner’s feelings.
+
+**Voluntary, with no pressure to respond**
+
+Options like “Just sharing ❤️” and “No rush” mean sharing never creates an obligation. In testing, one participant said they wouldn’t share a negative mood because they didn’t want their partner to worry, so Feelio keeps sharing light and optional.
+
+**Privacy cover**
+
+Emotions are personal. The physical cover keeps updates hidden from people nearby, and the charm uses presets instead of voice messages to reduce the risk of misuse (Akrich, 1992).
+
+**A subtle light, not a notification**
+
+The light lets partners notice an update without being interrupted. Feelio gives the information, but understanding and responding are still up to the partner, since awareness comes from how people act on information, not the information itself (Schmidt, 2002).
+
+**Matching statuses**
+
+Earlier one-way objects risked leaving senders unsure whether their partner had noticed (Strong & Gaver, 1996); Feelio’s matching statuses confirm mutual acknowledgement.
+
+# 2. Design Process and Concept Evolution
+
+## 2.1. Research and key insights
+
+### Focused Research & Synthesis (Interview Round 2)
+
+A second round of six interviews explored how couples recognise, interpret and respond to each other's emotions. We identified five themes: emotional awareness, uncertainty, clarification, responses and communication timing.
+
+> *P4: “Do not make the other person guess.”*
+
+> *P1: “I wouldn't really talk about it until I'm ready.”*
+
+### From Research to Design
+
+We translated our research findings into five design implications:
+
+- **Emotional Awareness:** Help partners recognise emotional changes.
+- **Clarification:** Provide context beyond emotion labels.
+- **Low-Effort Expression:** Make emotional sharing quick and simple.
+- **Supportive Responses:** Enable thoughtful, lightweight replies.
+- **Communication Readiness:** Respect when partners are ready to communicate.
+
+The 3C Collaboration Model (Fuks et al., 2008) helped us consider how emotional sharing could support communication and coordination between partners.
+
+## 2.2. Ideation and concept development
+
+### Ideation & Social/Mobile Possibilities
+
+Our initial concept combined a mood-changing keychain with a companion app. Drawing on Tangible Computing, we shifted towards paired, portable charms that enable partners to share emotional updates through physical interactions.
+
+This explored the potential of connected objects to support emotional awareness and asynchronous communication without requiring an immediate conversation.
+
+### Why a charm, not an app
+
+Phone notifications can disrupt close relationships (Olsson et al., 2020). Feelio provides a dedicated physical channel that supports later conversations without requiring partners to open their phones (Hollan & Stornetta, 1992).
+
+Small objects can express companionship, while handling them can become an act of affection (Strong & Gaver, 1996). Tangible interaction informed our use of pressing and nodding as physical gestures for sharing (Hornecker & Buur, 2006).
+
+## 2.3. Prototype iterations
+
+### Prototyping
+
+We developed wireframes, storyboards, paper prototypes and physical prototypes to explore emotion selection, message sharing, interaction feedback and privacy. Early prototypes simulated voice messages and explored alternative physical controls to investigate different ways of communicating through a tangible object.
+
+## 2.4. Evaluation and refinement
+
+### Initial Prototype Evaluation (Interview Round 3)
+
+We conducted scenario-based prototype testing with six participants to explore emotional sharing and communication between partners. Testing revealed that emotion labels alone lacked sufficient context, while emotional awareness could influence how and when partners approached each other.
+
+### Refined Prototype Evaluation & Survey (Interview Round 4)
+
+A further six participants evaluated the prototype and completed a survey. They valued playful, low-effort communication but struggled with physical controls and feedback. Five of six saw strong potential for positive communication; five of six also identified possible misunderstandings.
+
+### Design Refinement
+
+Based on the findings, we refined Feelio to:
+
+- **Add Communication Context:** Pair emotions with preset communication needs.
+- **Improve Interaction Clarity:** Refine physical controls and message feedback.
+- **Support Emotional Privacy:** Introduce a physical privacy cover.
+- **Encourage Supportive Communication:** Replace simulated voice messages with preset replies and refine their wording.
+- **Provide Subtle Feedback:** Add light signals to communicate interaction states.
+
+# 3. Team Role and Contributions
+
+All members contributed to user research and design, concept development and iteration, wireframing and prototyping, and usability testing.
+
+| Team member | Contribution |
+| --- | --- |
+| Hataipat Chomchoei - 49598029 | **Documentation Lead.** Research synthesis; documentation; cardboard and clay prototypes; poster content. |
+| Joli Lui - 49460386 | **Meeting Facilitator.** Research synthesis; technical prototype development and coding; poster and pitch content. |
+| Lester Lu - 47392559 | **Research Lead.** Secondary research; cardboard prototype. |
+| Pauline Tseng - 48702696 | **Cross-Functional Contributor.** Ethical considerations; cardboard prototype; tradeshow activity scenarios. |
+| TingYu Liu - 49551426 | **Project Manager.** Project coordination; cardboard prototype; poster and user manual design and creation. |
+
+# 4. Reference
+
+Akrich, M. (1992). The de-scription of technical objects. In W. E. Bijker & J. Law (Eds.), *Shaping technology/building society: Studies in sociotechnical change* (pp. 205–224). MIT Press.
+
+Fuks, H., Raposo, A., Gerosa, M. A., Pimentel, M., & Lucena, C. J. P. (2008). The 3C collaboration model. In N. Kock (Ed.), *Encyclopedia of e-collaboration* (pp. 637–644). Information Science Reference.
+
+Hollan, J., & Stornetta, S. (1992). Beyond being there. In *Proceedings of the SIGCHI Conference on Human Factors in Computing Systems (CHI ‘92)* (pp. 119–125). ACM.
+
+Hornecker, E., & Buur, J. (2006). Getting a grip on tangible interaction: A framework on physical space and social interaction. In *Proceedings of the SIGCHI Conference on Human Factors in Computing Systems (CHI ‘06)*. ACM.
+
+Olsson, T., Jarusriboonchai, P., Woźniak, P., Paasovaara, S., Väänänen, K., & Lucero, A. (2020). Technologies for enhancing collocated social interaction: Review of design solutions and approaches. *Computer Supported Cooperative Work (CSCW), 29*, 29–83. https://doi.org/10.1007/s10606-019-09345-0
+
+Sakel, S., Wanderwitz, I., Schmidt, A., & Terzimehić, N. (2025). Us-reflection: Designing for meaningful social interactions. *Proceedings of the ACM on Human-Computer Interaction, 9*(5), Article MHCI040. https://doi.org/10.1145/3743717
+
+Schmidt, K. (2002). The problem with ‘awareness’: Introductory remarks on ‘Awareness in CSCW’. *Computer Supported Cooperative Work, 11*, 285–298.
+
+Strong, R., & Gaver, B. (1996). Feather, scent, and shaker: Supporting simple intimacy. In *Proceedings of CSCW ‘96*. ACM.
