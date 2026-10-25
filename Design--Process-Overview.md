@@ -113,7 +113,7 @@ Small objects can express companionship, while handling them can become an act o
 We developed wireframes, storyboards, paper prototypes and physical prototypes to explore emotion selection, message sharing, interaction feedback and privacy. Early prototypes simulated voice messages and explored alternative physical controls to investigate different ways of communicating through a tangible object.
 
 The [Prototype Iterations](https://github.com/L-Joli/deco3500-leave-me-alone/tree/main/docs/design/prototype-iterations) document this progression through images: initial wireframes, the app and interchangeable faceplate concept, the charm-only concept with simulated voice messaging, and the physical and functional prototypes using preset messages. These show how we moved interaction from the companion app onto the charms themselves.
-<img width="4032" height="3024" alt="Image (2)" src="https://github.com/user-attachments/assets/e52ea6cc-3c31-4858-b329-9567bce15550" />
+<img width="600" alt="Image (2)" src="https://github.com/user-attachments/assets/e52ea6cc-3c31-4858-b329-9567bce15550" />
 
 
 ## 2.4. Evaluation and refinement
