@@ -75,6 +75,8 @@ We translated our research findings into five design implications:
 
 The 3C Collaboration Model (Fuks et al., 2008) helped us consider how emotional sharing could support communication and coordination between partners.
 
+Our interpretation of the research is documented in the [Secondary Research Synthesis](https://github.com/L-Joli/deco3500-leave-me-alone/blob/main/docs/research/secondary/secondary-research-synthesis.md). It connects emotional awareness, communication timing and tangible interaction to our design direction. The [Round 2 interview records and synthesis](https://github.com/L-Joli/deco3500-leave-me-alone/tree/main/docs/research/primary/interview-round-2) provide the primary evidence behind our five design implications.
+
 ## 2.2. Ideation and concept development
 
 ### Ideation & Social/Mobile Possibilities
@@ -97,27 +99,48 @@ Small objects can express companionship, while handling them can become an act o
 
 We developed wireframes, storyboards, paper prototypes and physical prototypes to explore emotion selection, message sharing, interaction feedback and privacy. Early prototypes simulated voice messages and explored alternative physical controls to investigate different ways of communicating through a tangible object.
 
+The [Prototype Iterations](https://github.com/L-Joli/deco3500-leave-me-alone/tree/main/docs/design/prototype-iterations) document this progression through images: initial wireframes, the app and interchangeable faceplate concept, the charm-only concept with simulated voice messaging, and the physical and functional prototypes using preset messages. These show how we moved interaction from the companion app onto the charms themselves.
+
 
 ## 2.4. Evaluation and refinement
 
 ### Initial Prototype Evaluation (Interview Round 3)
 
-We conducted scenario-based prototype testing with six participants to explore emotional sharing and communication between partners. Testing revealed that emotion labels alone lacked sufficient context, while emotional awareness could influence how and when partners approached each other.
+We conducted scenario-based testing with six participants using an early paper prototype and simulated interactions. Participants recognised that emotional updates could influence how and when they approached their partner. However, emotion labels alone lacked context: knowing someone was tired or angry did not explain why or what response they wanted.
+
+Testing also revealed confusion about the hand controls and uncertainty about recording and sending voice messages.
+
+| What we learned | How the design changed |
+| --- | --- |
+| Emotion labels alone did not communicate enough context. | We paired emotions with preset messages expressing communication needs. |
+| Participants expected the hands to navigate left and right, rather than separate selection and confirmation. | We introduced bidirectional navigation and a separate head confirmation action. |
+| Voice recording and sending were unclear. | We explored revised recording controls before replacing voice messages with preset messages to simplify interaction and limit opportunities for misuse. |
+
+The [Round 3 Research Synthesis](https://github.com/L-Joli/deco3500-leave-me-alone/blob/main/docs/research/primary/interview-round-3/research-synthesis.md) documents these findings. The [Meeting Notes](https://github.com/L-Joli/deco3500-leave-me-alone/blob/main/docs/Meeting%20Notes.md) record revised navigation on 22 September and the move to preset messages on 1 October.
 
 ### Refined Prototype Evaluation & Survey (Interview Round 4)
 
-A further six participants evaluated the prototype and completed a survey. They valued playful, low-effort communication but struggled with physical controls and feedback. Five of six saw strong potential for positive communication; five of six also identified possible misunderstandings.
+Three couples evaluated the refined prototype, and six participants completed a survey. They valued Feelio’s playful, low-effort communication but struggled with physical controls and interaction feedback. Participants missed head confirmation, did not independently discover the long-press action for viewing replies, and sometimes confused incoming messages with replies.
 
-### Design Refinement
+Feedback also showed that some preset messages sounded more serious than intended and that replies needed to fit the sender’s request. Five of six survey respondents rated the potential for positive communication at 4 or 5. Possible misunderstandings remained a concern: four answered “it depends on the situation,” one answered “yes” and one answered “no.”
 
-Based on the findings, we refined Feelio to:
+The final showcase includes visible reply controls, conversation history and revised message options. These address issues identified during testing, although further evaluation is needed to establish whether the changes resolve them.
 
-- **Add Communication Context:** Pair emotions with preset communication needs.
-- **Improve Interaction Clarity:** Refine physical controls and message feedback.
-- **Support Emotional Privacy:** Introduce a physical privacy cover.
-- **Encourage Supportive Communication:** Replace simulated voice messages with preset replies and refine their wording.
-- **Provide Subtle Feedback:** Add light signals to communicate interaction states.
+Supporting evidence is available in the [Round 4 Thematic Analysis](https://github.com/L-Joli/deco3500-leave-me-alone/blob/main/docs/research/primary/interview-round-4/thematic-analysis.md) and [Survey Responses](https://github.com/L-Joli/deco3500-leave-me-alone/blob/main/docs/research/primary/interview-round-4/survey-response.md).
 
+### Design Refinement and Reflection
+
+Across the evaluations and wider design process, we refined Feelio to:
+
+- **Add communication context:** Pair emotions with preset communication needs.
+- **Improve interaction clarity:** Separate navigation from confirmation and make messages and replies easier to follow.
+- **Support emotional privacy:** Use a physical cover to hide updates from people nearby.
+- **Encourage supportive communication:** Replace simulated voice messages with preset replies and refine their wording.
+- **Provide subtle feedback:** Use light signals to indicate incoming updates.
+
+The [Prototype Iterations](https://github.com/L-Joli/deco3500-leave-me-alone/tree/main/docs/design/prototype-iterations) show the progression from the app and keychain concept to the physical and functional charm prototypes.
+
+Overall, we learned that displaying an emotion is only the starting point. Users also need context, clear controls and control over when they communicate. Head confirmation remains a discoverability concern, and even subtle signals may create pressure to respond. Our evaluations provide evidence about usability and perceived value, rather than demonstrating reduced conflict or improved relationships over time.
 # 3. Team Role and Contributions
 
 **GitHub Team Project:** [View contribution](https://github.com/users/L-Joli/projects/3)
